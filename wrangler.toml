@@ -1,0 +1,7 @@
+name = "char-lock"
+main = "worker.js"
+compatibility_date = "2024-12-01"
+
+[[kv_namespaces]]
+binding = "SYAN_KV"
+id = "填你的KV命名空间ID"
